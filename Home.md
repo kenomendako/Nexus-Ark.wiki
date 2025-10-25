@@ -8,11 +8,6 @@
 
 *   [[Macでの使い方]]
 
-### 💡 使い方ガイド (How-to Guides)
-
-
-### ❓ よくある質問 (FAQ)
-
 
 ### 🐞 既知の不具合と更新情報 (Known Issues & Updates)
 
