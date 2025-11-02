@@ -41,11 +41,11 @@ TailScaleのサイトでアカウントを作成してログインすること�
 ## 8.リモート端末側のTailScaleを起動する
 Windows側の設定とほぼ共通なので、共通部分は割愛する。「接続リクエスト」という確認がでるが、「OK」を押す。
 
-<img width="720" height="1604" alt="Screenshot_20251102-183207" src="https://github.com/user-attachments/assets/f1cb2607-1f8b-47d5-8f67-c08af007078c" />
+<img width="720" height="1604" alt="Screenshot_20251102-183207" src="https://github.com/user-attachments/assets/7a7037dd-8f34-47e2-b98c-9de17032acc0" />
 
 Windows側と同じようにアカウント設定まで終わったら、"Connect" というボタンを押す。次回の起動からはこの画面になる。
 
-<img width="720" height="1604" alt="repaint_Screenshot_20251102-183246" src="https://github.com/user-attachments/assets/d7676fb4-8c3d-438d-b2d2-b893b3ba9de1" />
+<img width="720" height="1604" alt="repaint_Screenshot_20251102-183246" src="https://github.com/user-attachments/assets/321f7c06-72f0-4d41-b4b3-890d5868d326" />
 
 すると、今操作しているリモート端末と、NexusArkを起動したPCのリストが見える。NexusArkを起動したPCの行をタップする。
 
