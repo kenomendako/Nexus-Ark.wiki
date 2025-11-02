@@ -8,7 +8,7 @@
 
 *   [[Macでの使い方]]
 
-*   [[TailScaleの導入方法 for Windows]]
+*   [[TailScaleの導入方法 for Windows]]（スマホからPCのNexus Arkに安全に接続する方法）
 
 
 ### 🐞 既知の不具合と更新情報 (Known Issues & Updates)
