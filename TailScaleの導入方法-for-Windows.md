@@ -22,5 +22,6 @@ WindowsのメニューからTailScaleを探して実行する。PC外から使�
 TailScaleのサイトでアカウントを作成してログインすることも出来るが、後ほどリモートの端末からログインする手間を考え、認証サービスの利用を強く推奨する。
 <img width="786" height="593" alt="スクリーンショット 2025-10-28 174014" src="https://github.com/user-attachments/assets/e9ecb676-a704-4eae-9b25-e23d3674d241" />
 <img width="786" height="593" alt="スクリーンショット 2025-10-28 174021" src="https://github.com/user-attachments/assets/f62e4733-9322-450b-ac9f-2f9032e291e7" />
-<img width="1920" height="1032" alt="スクリーンショット 2025-10-28 174040" src="https://github.com/user-attachments/assets/e4de9c65-284c-40ea-9105-4113b3381dd9" />
+<img width="619" height="906" alt="image" src="https://github.com/user-attachments/assets/2cbd024a-3bdc-4712-8873-c7e8c37a1f1a" />
+
 アカウントの設定まで終わったら、TailScaleのサイトは閉じておいてよい。
