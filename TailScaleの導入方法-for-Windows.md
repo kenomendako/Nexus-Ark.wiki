@@ -7,6 +7,7 @@ https://tailscale.com/download
 
 ## 3. ウィザードに従って進める
 Next->Next->Install->Finishを順にクリックする。
+
 <img width="495" height="387" alt="スクリーンショット 2025-10-28 173916" src="https://github.com/user-attachments/assets/3424b708-d03e-44bf-a9da-249479ee2476" />
 <img width="495" height="387" alt="スクリーンショット 2025-10-28 173924" src="https://github.com/user-attachments/assets/2262b009-205a-4660-b330-d6081b15077c" />
 <img width="495" height="387" alt="スクリーンショット 2025-10-28 173935" src="https://github.com/user-attachments/assets/0ef9422f-79d3-403f-8a25-10643738e9a3" />
