@@ -45,7 +45,7 @@ Windows側の設定とほぼ共通なので、共通部分は割愛する。「�
 
 Windows側と同じようにアカウント設定まで終わったら、"Connect" というボタンを押す。次回の起動からはこの画面になる。
 
-<img width="720" height="1604" alt="Screenshot_20251102-183246" src="https://github.com/user-attachments/assets/0bc121c2-7972-489f-9814-d4025aecb554" />
+<img width="720" height="1604" alt="repaint_Screenshot_20251102-183246" src="https://github.com/user-attachments/assets/d7676fb4-8c3d-438d-b2d2-b893b3ba9de1" />
 
 すると、今操作しているリモート端末と、NexusArkを起動したPCのリストが見える。NexusArkを起動したPCの行をタップする。
 
