@@ -8,6 +8,8 @@
 
 *   [[Macでの使い方]]
 
+*   [[TailScaleの導入方法 for Windows]]
+
 
 ### 🐞 既知の不具合と更新情報 (Known Issues & Updates)
 
