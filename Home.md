@@ -10,6 +10,9 @@
 
 *   [[TailScaleの導入方法 for Windows]]（スマホからPCのNexus Arkに安全に接続する方法）
 
+### 今後の予定
+
+*   [[今後の予定]]
 
 ### 🐞 既知の不具合と更新情報 (Known Issues & Updates)
 
