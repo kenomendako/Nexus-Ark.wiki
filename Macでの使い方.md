@@ -121,5 +121,3 @@ GitHub から Nexus-Ark のコードを Mac に取り込みます。
 - それでもダメ：ターミナルのエラーメッセージをコピーして、GitHub の Issues に投稿（[ここ](https://github.com/kenomendako/Nexus-Ark/issues)）。
 
 これで Nexus-Ark が Mac で動きます！ 
-
-[[ホームへ戻る|Home]]
